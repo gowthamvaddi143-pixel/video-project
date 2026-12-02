@@ -7,7 +7,7 @@ app.use(cors());
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 
-const connectionString = "mongodb://127.0.0.1:27017";
+const connectionString = "mongodb+srv://gowthamvaddi143_db_user:LxMGpBVkHBTTUsvB@cluster0.qvvofe7.mongodb.net/";
 const databaseName = "database_mern-apilication";
 
 // 1. GET all users from database_mern-apilication -> users collection
